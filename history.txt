@@ -1,0 +1,56 @@
+============================================================
+Time : 04-07-2026 01:56:42 PM
+User : python chatbot.py
+Question : tell me your name
+Bot : Can you ask the question differently?
+============================================================
+
+============================================================
+Time : 04-07-2026 01:56:48 PM
+User : python chatbot.py
+Question : what is your name
+Bot : My name is DecodeBot.
+============================================================
+
+============================================================
+Time : 04-07-2026 01:56:58 PM
+User : python chatbot.py
+Question : what do you do
+Bot : Can you ask the question differently?
+============================================================
+
+============================================================
+Time : 04-07-2026 01:57:07 PM
+User : python chatbot.py
+Question : tell me about ml
+Bot : Can you ask the question differently?
+============================================================
+
+============================================================
+Time : 04-07-2026 01:57:42 PM
+User : python chatbot.py
+Question : what is machine learning
+Bot : Machine Learning is a branch of AI where computers learn from data.
+============================================================
+
+============================================================
+Time : 05-07-2026 02:28:25 AM
+User : help
+Question : abdul aziz
+Bot : Please type 'help' to see available commands.
+============================================================
+
+============================================================
+Time : 05-07-2026 02:28:38 AM
+User : help
+Question : enter your name
+Bot : Can you ask the question differently?
+============================================================
+
+============================================================
+Time : 05-07-2026 02:28:47 AM
+User : help
+Question : how are you
+Bot : I'm always ready to help.
+============================================================
+
